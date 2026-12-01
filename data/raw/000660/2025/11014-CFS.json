@@ -1413,6 +1413,7 @@
       "thstrm_amount": "11205117000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "7587329000000",
+      "frmtrm_amount": "7587329000000",
       "ord": "2",
       "currency": "KRW"
     },
@@ -1430,6 +1431,7 @@
       "thstrm_amount": "10814515000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "9135688000000",
+      "frmtrm_amount": "9135688000000",
       "ord": "3",
       "currency": "KRW"
     },
@@ -1447,6 +1449,7 @@
       "thstrm_amount": "0",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "-104847000000",
+      "frmtrm_amount": "-104847000000",
       "ord": "8",
       "currency": "KRW"
     },
@@ -1464,6 +1467,7 @@
       "thstrm_amount": "103987000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "-7773740000000",
+      "frmtrm_amount": "-7773740000000",
       "ord": "9",
       "currency": "KRW"
     },
@@ -1481,6 +1485,7 @@
       "thstrm_amount": "50666000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "87836000000",
+      "frmtrm_amount": "87836000000",
       "ord": "10",
       "currency": "KRW"
     },
@@ -1498,6 +1503,7 @@
       "thstrm_amount": "0",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "1315000000",
+      "frmtrm_amount": "1315000000",
       "ord": "11",
       "currency": "KRW"
     },
@@ -1515,6 +1521,7 @@
       "thstrm_amount": "1418035000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "619611000000",
+      "frmtrm_amount": "619611000000",
       "ord": "12",
       "currency": "KRW"
     },
@@ -1532,6 +1539,7 @@
       "thstrm_amount": "8000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "0",
+      "frmtrm_amount": "0",
       "ord": "13",
       "currency": "KRW"
     },
@@ -1549,6 +1557,7 @@
       "thstrm_amount": "446955000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "458392000000",
+      "frmtrm_amount": "458392000000",
       "ord": "14",
       "currency": "KRW"
     },
@@ -1566,6 +1575,7 @@
       "thstrm_amount": "6018271000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "7640162000000",
+      "frmtrm_amount": "7640162000000",
       "ord": "15",
       "currency": "KRW"
     },
@@ -1583,6 +1593,7 @@
       "thstrm_amount": "4099968000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "14425050000000",
+      "frmtrm_amount": "14425050000000",
       "ord": "16",
       "currency": "KRW"
     },
@@ -1600,6 +1611,7 @@
       "thstrm_amount": "-32914535000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "-9391319000000",
+      "frmtrm_amount": "-9391319000000",
       "ord": "17",
       "currency": "KRW"
     },
@@ -1617,6 +1629,7 @@
       "thstrm_amount": "85216000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "44305000000",
+      "frmtrm_amount": "44305000000",
       "ord": "18",
       "currency": "KRW"
     },
@@ -1634,6 +1647,7 @@
       "thstrm_amount": "28529000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "28752000000",
+      "frmtrm_amount": "28752000000",
       "ord": "19",
       "currency": "KRW"
     },
@@ -1651,6 +1665,7 @@
       "thstrm_amount": "916000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "0",
+      "frmtrm_amount": "0",
       "ord": "20",
       "currency": "KRW"
     },
@@ -1668,6 +1683,7 @@
       "thstrm_amount": "4460172000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "1355964000000",
+      "frmtrm_amount": "1355964000000",
       "ord": "21",
       "currency": "KRW"
     },
@@ -1685,6 +1701,7 @@
       "thstrm_amount": "15419000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "22989000000",
+      "frmtrm_amount": "22989000000",
       "ord": "22",
       "currency": "KRW"
     },
@@ -1702,6 +1719,7 @@
       "thstrm_amount": "3463000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "4825000000",
+      "frmtrm_amount": "4825000000",
       "ord": "23",
       "currency": "KRW"
     },
@@ -1719,6 +1737,7 @@
       "thstrm_amount": "15415766000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "1362185000000",
+      "frmtrm_amount": "1362185000000",
       "ord": "24",
       "currency": "KRW"
     },
@@ -1736,6 +1755,7 @@
       "thstrm_amount": "3079783000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "0",
+      "frmtrm_amount": "0",
       "ord": "25",
       "currency": "KRW"
     },
@@ -1753,6 +1773,7 @@
       "thstrm_amount": "272150000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "1846000000",
+      "frmtrm_amount": "1846000000",
       "ord": "26",
       "currency": "KRW"
     },
@@ -1770,6 +1791,7 @@
       "thstrm_amount": "18370000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "10450000000",
+      "frmtrm_amount": "10450000000",
       "ord": "27",
       "currency": "KRW"
     },
@@ -1787,6 +1809,7 @@
       "thstrm_amount": "-3005438000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "-264582000000",
+      "frmtrm_amount": "-264582000000",
       "ord": "28",
       "currency": "KRW"
     },
@@ -1804,6 +1827,7 @@
       "thstrm_amount": "2137000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "19532000000",
+      "frmtrm_amount": "19532000000",
       "ord": "29",
       "currency": "KRW"
     },
@@ -1821,6 +1845,7 @@
       "thstrm_amount": "7726000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "17367000000",
+      "frmtrm_amount": "17367000000",
       "ord": "30",
       "currency": "KRW"
     },
@@ -1838,6 +1863,7 @@
       "thstrm_amount": "106445000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "20734000000",
+      "frmtrm_amount": "20734000000",
       "ord": "31",
       "currency": "KRW"
     },
@@ -1855,6 +1881,7 @@
       "thstrm_amount": "685237000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "525650000000",
+      "frmtrm_amount": "525650000000",
       "ord": "32",
       "currency": "KRW"
     },
@@ -1872,6 +1899,7 @@
       "thstrm_amount": "6000000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "16678000000",
+      "frmtrm_amount": "16678000000",
       "ord": "33",
       "currency": "KRW"
     },
@@ -1889,6 +1917,7 @@
       "thstrm_amount": "15648350000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "8672460000000",
+      "frmtrm_amount": "8672460000000",
       "ord": "34",
       "currency": "KRW"
     },
@@ -1906,6 +1935,7 @@
       "thstrm_amount": "32511390000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "18774763000000",
+      "frmtrm_amount": "18774763000000",
       "ord": "35",
       "currency": "KRW"
     },
@@ -1923,6 +1953,7 @@
       "thstrm_amount": "37610647000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "19845971000000",
+      "frmtrm_amount": "19845971000000",
       "ord": "36",
       "currency": "KRW"
     },
@@ -1940,6 +1971,7 @@
       "thstrm_amount": "30436000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "31715000000",
+      "frmtrm_amount": "31715000000",
       "ord": "37",
       "currency": "KRW"
     },
@@ -1957,6 +1989,7 @@
       "thstrm_amount": "4567175000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "266689000000",
+      "frmtrm_amount": "266689000000",
       "ord": "38",
       "currency": "KRW"
     },
@@ -1974,6 +2007,7 @@
       "thstrm_amount": "808963000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "1070846000000",
+      "frmtrm_amount": "1070846000000",
       "ord": "39",
       "currency": "KRW"
     },
@@ -1991,6 +2025,7 @@
       "thstrm_amount": "246445000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "234612000000",
+      "frmtrm_amount": "234612000000",
       "ord": "40",
       "currency": "KRW"
     },
@@ -2008,6 +2043,7 @@
       "thstrm_amount": "-91444000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "43502000000",
+      "frmtrm_amount": "43502000000",
       "ord": "41",
       "currency": "KRW"
     },
@@ -2025,6 +2061,7 @@
       "thstrm_amount": "-390602000000",
       "frmtrm_q_nm": "제 77 기 3분기",
       "frmtrm_q_amount": "1548359000000",
+      "frmtrm_amount": "1548359000000",
       "ord": "42",
       "currency": "KRW"
     },
